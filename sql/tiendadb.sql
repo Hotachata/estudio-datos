@@ -12,7 +12,7 @@ ORDER BY precio DESC;
 -- Los clientes cuyo nombre empieza con `'J'` y que se registraron en 2024 o después
 SELECT id, nombre, fecha_registro
 FROM clientes
-WHERE nombre LIKE 'J%' AND fecha_registro > '2024-00-00';
+WHERE nombre LIKE 'J%' AND fecha_registro > '2024-01-01';
 
 -- Escribe una consulta que **creas** que va a fallar o a devolver algo raro, predice qué pasa y ejecútala
 SELECT id, nombre, fecha_registro
