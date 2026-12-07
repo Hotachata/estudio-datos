@@ -1,18 +1,14 @@
-CREATE DATABASE analysis;
+CREATE TABLE animals_in_collection(
+    total_animals NUMERIC,
+    total_sections NUMERIC,
 
-CREATE TABLE teachers (
-	id bigserial,							--special integer type that auto-increments every time you add a row to the table
-	first_name varchar(25),
-	last_name varchar(50),
-	school varchar(50),
-	hire_date date,
-	salary numeric
 );
 
-INSERT INTO teachers (first_name, last_name, school, hire_date, salary) VALUES 
-('Janet', 'Smith', 'F.D. Roosevelt HS', '2011-10-30', 36200),
-('Lee', 'Reynolds', 'F.D. Roosevelt HS', '1993-05-22', 65000),
-('Samuel', 'Cole', 'Myers Middle School', '2005-08-01', 43500),
-('Samantha', 'Bush', 'Myers Middle School', '2011-10-30', 36200),
-('Betty', 'Diaz', 'Myers Middle School', '2005-08-30', 43500),
-('Kathleen', 'Roush', 'F.D. Roosevelt HS', '2010-10-22', 38500);
+CREATE TABLE animal(
+    id BIGSERIAL,
+    name VARCHAR(255),
+    weight NUMERIC,
+    species VARCHAR(255),
+    zoo_section VARCHAR(255),
+    asignated_keeper VARCHAR(255)
+);
