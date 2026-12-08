@@ -17,4 +17,11 @@ WHERE nombre LIKE 'J%' AND fecha_registro > '2024-01-01';
 -- Escribe una consulta que **creas** que va a fallar o a devolver algo raro, predice qué pasa y ejecútala
 SELECT id, nombre, fecha_registro
 FROM clientes
-WHERE fecha_registro > '20230000';
+WHERE fecha_registro > '20230000'; --imprime todos los registros de la bd
+
+SELECT typeof(fecha_registro), typeof('20230000') FROM clientes LIMIT 1         --ambos textos son de tipo TEXT
+
+/*
+    Las fechas en SQLite se guardan como tipo TEXT ("YYYY-MM-DD HH:MM:SS.SSS"), y como dice la documentación de SQL https://www.sqlite.org/datatype3.html, 4.1, 
+    < When two TEXT values are compared an appropriate collating sequence is used to determine the result >
+ */
